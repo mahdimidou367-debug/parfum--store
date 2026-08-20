@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUXE SCENT | Premium Perfumes</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">LUXE<span>SCENT</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Perfumes</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="cart-button" onclick="openCart()">
+    🛒 Cart <span id="cart-count">0</span>
+</button>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="small-title">LUXURY FRAGRANCES</p>
+
+            <h1>Discover Your<br><span>Signature Scent</span></h1>
+
+            <p>
+                Discover our exclusive collection of premium fragrances,
+                carefully selected for elegance, confidence and style.
+            </p>
+
+            <a href="#products" class="hero-button">
+                Explore Collection
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- Products -->
+    <section class="products-section" id="products">
+
+        <div class="section-title">
+            <p>OUR COLLECTION</p>
+            <h2>Premium Perfumes</h2>
+            <span></span>
+        </div>
+
+
+        <div class="products-grid">
+
+            <!-- Product 1 -->
+            <article class="product-card">
+
+                <div class="product-image">
+                    <img src="images/pexels-arjunn-la-1561931-19055592.jpg"
+                         alt="Nautica Voyage Perfume">
+                </div>
+
+                <div class="product-info">
+
+                    <p class="product-category">MEN'S FRAGRANCE</p>
+
+                    <h3>Nautica Voyage</h3>
+
+                    <p class="description">
+                        A fresh and elegant fragrance with a clean,
+                        sophisticated character.
+                    </p>
+
+                    <div class="product-bottom">
+                        <strong>3000 DZ</strong>
+
+                        <button class="buy-button"
+                                onclick="addToCart('Nautica Voyage', 3000)">
+                            Add to Cart
+                        </button>
+                    </div>
+
+                </div>
+            </article>
+
+
+            <!-- Product 2 -->
+            <article class="product-card">
+
+                <div class="product-image">
+                    <img src="images/pexels-tolulope-abe-253086310-12556542.jpg"
+                         alt="Givenchy Gentleman Perfume">
+                </div>
+
+                <div class="product-info">
+
+                    <p class="product-category">MEN'S FRAGRANCE</p>
+
+                    <h3>Givenchy Gentleman</h3>
+
+                    <p class="description">
+                        A refined and powerful scent created for
+                        the modern gentleman.
+                    </p>
+
+                    <div class="product-bottom">
+                        <strong>2990 DZ</strong>
+
+                        <button class="buy-button"
+                                onclick="addToCart('Givenchy Gentleman', 2990)">
+                            Add to Cart
+                        </button>
+                    </div>
+
+                </div>
+            </article>
+
+
+            <!-- Product 3 -->
+            <article class="product-card">
+
+                <div class="product-image">
+                    <img src="images/pexels-god-picture-369194295-14466498.jpg"
+                         alt="Jean Paul Gaultier Le Male Perfume">
+                </div>
+
+                <div class="product-info">
+
+                    <p class="product-category">MEN'S FRAGRANCE</p>
+
+                    <h3>Jean Paul Gaultier Le Male</h3>
+
+                    <p class="description">
+                        An iconic fragrance with a bold,
+                        unforgettable personality.
+                    </p>
+
+                    <div class="product-bottom">
+                        <strong>3500 DZ</strong>
+
+                        <button class="buy-button"
+                                onclick="addToCart('Jean Paul Gaultier Le Male', 3500)">
+                            Add to Cart
+                        </button>
+                    </div>
+
+                </div>
+            </article>
+
+
+            <!-- Product 4 -->
+            <article class="product-card">
+
+                <div class="product-image">
+                    <img src="images/pexels-isidor-bobinec-94539949-9202848.jpg"
+                         alt="Emporio Armani Perfume">
+                </div>
+
+                <div class="product-info">
+
+                    <p class="product-category">WOMEN'S FRAGRANCE</p>
+
+                    <h3>Emporio Armani</h3>
+
+                    <p class="description">
+                        A beautiful and elegant fragrance with
+                        a modern luxurious touch.
+                    </p>
+
+                    <div class="product-bottom">
+                        <strong>3200 DZ</strong>
+
+                        <button class="buy-button"
+                                onclick="addToCart('Emporio Armani', 3200)">
+                            Add to Cart
+                        </button>
+                    </div>
+
+                </div>
+            </article>
+
+
+            <!-- Product 5 -->
+            <article class="product-card">
+
+                <div class="product-image">
+                    <img src="images/pexels-lala-jafarova-550496762-20591858.jpg"
+                         alt="Chanel Chance Perfume">
+                </div>
+
+                <div class="product-info">
+
+                    <p class="product-category">WOMEN'S FRAGRANCE</p>
+
+                    <h3>Chanel Chance</h3>
+
+                    <p class="description">
+                        A fresh, elegant and timeless fragrance
+                        with a luxurious feminine character.
+                    </p>
+
+                    <div class="product-bottom">
+                        <strong>2500 DZ</strong>
+
+                        <button class="buy-button"
+                                onclick="addToCart('Chanel Chance', 2500)">
+                            Add to Cart
+                        </button>
+                    </div>
+
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section class="about" id="about">
+
+        <div class="about-content">
+
+            <p class="small-title">ABOUT LUXE SCENT</p>
+
+            <h2>Elegance Has<br>A Fragrance.</h2>
+
+            <p>
+                At LUXE SCENT, we believe that a fragrance is more
+                than just a perfume. It is a signature, a memory,
+                and a reflection of your personality.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+
+        <div class="section-title">
+            <p>GET IN TOUCH</p>
+            <h2>Contact Us</h2>
+            <span></span>
+        </div>
+
+        <div class="contact-box">
+
+            <input type="text" placeholder="Your Name">
+
+            <input type="email" placeholder="Your Email">
+
+            <textarea placeholder="Your Message"></textarea>
+
+            <button class="send-button">
+                Send Message
+            </button>
+
+        </div>
+
+    </section>
+
+<!-- Shopping Cart -->
+<div id="cart-modal" class="cart-modal">
+
+    <div class="cart-box">
+
+        <button class="close-cart" onclick="closeCart()">×</button>
+
+        <h2>Your Cart</h2>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-total">
+            <span>Total</span>
+            <strong id="cart-total">0 DZ</strong>
+        </div>
+
+       <button class="checkout-button" onclick="openCheckout()">
+    Checkout
+</button>
+
+    </div>
+
+</div>
+<!-- Professional Checkout -->
+<div id="checkout-modal" class="cart-modal">
+
+    <div class="checkout-box">
+
+        <button class="close-cart" onclick="closeCheckout()">×</button>
+
+        <div class="checkout-header">
+            <p>SECURE CHECKOUT</p>
+            <h2>Complete Your Order</h2>
+            <span></span>
+        </div>
+
+        <!-- Order Summary -->
+        <div class="checkout-summary">
+
+            <div class="summary-title">
+                <h3>Order Summary</h3>
+            </div>
+
+            <div id="checkout-items"></div>
+
+            <div class="checkout-total">
+                <span>Total</span>
+                <strong id="checkout-total">0 DZ</strong>
+            </div>
+
+        </div>
+
+        <!-- Customer Information -->
+        <div class="customer-section">
+
+            <h3>Customer Information</h3>
+
+            <div class="form-group">
+                <label for="customer-name">Full Name</label>
+
+                <input
+                    type="text"
+                    id="customer-name"
+                    placeholder="Enter your full name"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="customer-phone">Phone Number</label>
+
+                <input
+                    type="tel"
+                    id="customer-phone"
+                    placeholder="05 XX XX XX XX"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+    <label for="customer-wilaya">Wilaya</label>
+
+ <select id="customer-wilaya" required>
+
+    <option value="">Select your wilaya</option>
+
+    <option value="Adrar">01 - Adrar</option>
+    <option value="Chlef">02 - Chlef</option>
+    <option value="Laghouat">03 - Laghouat</option>
+    <option value="Oum El Bouaghi">04 - Oum El Bouaghi</option>
+    <option value="Batna">05 - Batna</option>
+    <option value="Béjaïa">06 - Béjaïa</option>
+    <option value="Biskra">07 - Biskra</option>
+    <option value="Béchar">08 - Béchar</option>
+    <option value="Blida">09 - Blida</option>
+    <option value="Bouira">10 - Bouira</option>
+    <option value="Tamanrasset">11 - Tamanrasset</option>
+    <option value="Tébessa">12 - Tébessa</option>
+    <option value="Tlemcen">13 - Tlemcen</option>
+    <option value="Tiaret">14 - Tiaret</option>
+    <option value="Tizi Ouzou">15 - Tizi Ouzou</option>
+    <option value="Alger">16 - Alger</option>
+    <option value="Djelfa">17 - Djelfa</option>
+    <option value="Jijel">18 - Jijel</option>
+    <option value="Sétif">19 - Sétif</option>
+    <option value="Saïda">20 - Saïda</option>
+    <option value="Skikda">21 - Skikda</option>
+    <option value="Sidi Bel Abbès">22 - Sidi Bel Abbès</option>
+    <option value="Annaba">23 - Annaba</option>
+    <option value="Guelma">24 - Guelma</option>
+    <option value="Constantine">25 - Constantine</option>
+    <option value="Médéa">26 - Médéa</option>
+    <option value="Mostaganem">27 - Mostaganem</option>
+    <option value="M'Sila">28 - M'Sila</option>
+    <option value="Mascara">29 - Mascara</option>
+    <option value="Ouargla">30 - Ouargla</option>
+    <option value="Oran">31 - Oran</option>
+    <option value="El Bayadh">32 - El Bayadh</option>
+    <option value="Illizi">33 - Illizi</option>
+    <option value="Bordj Bou Arréridj">34 - Bordj Bou Arréridj</option>
+    <option value="Boumerdès">35 - Boumerdès</option>
+    <option value="El Tarf">36 - El Tarf</option>
+    <option value="Tindouf">37 - Tindouf</option>
+    <option value="Tissemsilt">38 - Tissemsilt</option>
+    <option value="El Oued">39 - El Oued</option>
+    <option value="Khenchela">40 - Khenchela</option>
+    <option value="Souk Ahras">41 - Souk Ahras</option>
+    <option value="Tipaza">42 - Tipaza</option>
+    <option value="Mila">43 - Mila</option>
+    <option value="Aïn Defla">44 - Aïn Defla</option>
+    <option value="Naâma">45 - Naâma</option>
+    <option value="Aïn Témouchent">46 - Aïn Témouchent</option>
+    <option value="Ghardaïa">47 - Ghardaïa</option>
+    <option value="Relizane">48 - Relizane</option>
+
+    <option value="Timimoun">49 - Timimoun</option>
+    <option value="Bordj Badji Mokhtar">50 - Bordj Badji Mokhtar</option>
+    <option value="Ouled Djellal">51 - Ouled Djellal</option>
+    <option value="Béni Abbès">52 - Béni Abbès</option>
+    <option value="In Salah">53 - In Salah</option>
+    <option value="In Guezzam">54 - In Guezzam</option>
+    <option value="Touggourt">55 - Touggourt</option>
+    <option value="Djanet">56 - Djanet</option>
+    <option value="El M'Ghair">57 - El M'Ghair</option>
+    <option value="El Meniaa">58 - El Meniaa</option>
+
+</select>
+</div>
+
+<div class="form-group">
+    <label for="customer-city">City / Commune</label>
+
+    <input
+        type="text"
+        id="customer-city"
+        placeholder="Enter your city or commune"
+        required
+    >
+</div>
+
+<div class="form-group">
+    <label for="customer-address">Delivery Address</label>
+
+    <textarea
+        id="customer-address"
+        placeholder="Enter your complete delivery address"
+        required
+    ></textarea>
+</div>
+
+<div class="delivery-info">
+    🚚 Delivery fee:
+    <strong id="delivery-fee">500 DZ</strong>
+</div>
+
+        </div>
+
+        <div class="checkout-note">
+            🔒 Your information is used only to process your order.
+        </div>
+
+        <form id="checkout-form">
+
+            <button
+                type="submit"
+                class="confirm-order-button">
+                Confirm Order on WhatsApp
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+    <!-- Footer -->
+    <footer>
+
+        <div class="logo">LUXE<span>SCENT</span></div>
+
+        <p>
+            Premium fragrances for unforgettable moments.
+        </p>
+
+        <p class="copyright">
+            © 2026 LUXE SCENT. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
